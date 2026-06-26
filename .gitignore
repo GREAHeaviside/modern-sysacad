@@ -13,3 +13,12 @@ dev-samples/
 .vscode/
 .idea/
 
+# Directorios de análisis, datos previos y de trabajo local
+reference_previous_frlr/
+html_frlr/
+scratch/
+
+# Archivos de configuración y de estado de Antigravity / IA
+.gemini/
+.antigravity/
+.system_generated/

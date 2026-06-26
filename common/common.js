@@ -17,6 +17,7 @@ const regionalMap = Object.freeze({
     frgp: 'General Pacheco',
     frh: 'Haedo',
     frl: 'La Rioja',
+    frlr: 'La Rioja',
     frlp: 'La Plata',
     frm: 'Mendoza',
     frn: 'Neuquén',
@@ -48,7 +49,7 @@ const getRegionalName = (hostname = window.location.hostname) => {
 
 const regionalName = getRegionalName();
 
-if (isMenuAlumno && !isErrorPage) {
+if (isMenuAlumno && !isErrorPage && regionalName !== 'La Rioja') {
     document.body.innerHTML = '';
 
     let logoUrl = chrome.runtime.getURL('icons/UTN_logo.png');

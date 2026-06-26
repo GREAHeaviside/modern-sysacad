@@ -1,0 +1,279 @@
+/* ============================================================
+   ModernSysacad - FRLR (Facultad Regional La Rioja)
+   CSS para menualumno.asp (Mobirise) y cabecera de subpáginas
+   ============================================================ */
+
+/* ── Variables (reusan las del common.css, definidas aquí como fallback) ── */
+:root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --border-color: #e2e8f0;
+  --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --primary-color: #3b82f6;
+  --primary-hover: #60a5fa;
+  --border-color: #334155;
+}
+
+/* ── Reset de Mobirise (solo en menualumno.asp) ── */
+/* Ocultamos todo el contenido Mobirise original;
+   el JS inyecta el nuevo HTML directo en el body. */
+.menu.cid-qv3OmZ16Kq,
+.engine,
+.mbr-section,
+section[id^="footer"],
+section[id^="content"],
+nav.navbar {
+  display: none !important;
+}
+
+/* ── Reset de cabecera de subpáginas (ASP clásico de FRLR) ──
+   La tabla de 1020px con el logo UTN y logosys2 es idéntica
+   en todas las subpáginas; la ocultamos y el common.css
+   maneja el resto del diseño. */
+table[width="1020px"],
+table[width="1020"] {
+  display: none !important;
+}
+
+/* ── Body base para la página del menú ── */
+body {
+  background-color: var(--bg-primary) !important;
+  background-image: none !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-family) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 100vh !important;
+  box-sizing: border-box !important;
+}
+
+/* ── Hero header ── */
+.frlr-hero {
+  width: 100%;
+  background: linear-gradient(135deg, #1e40af 0%, #2563eb 60%, #3b82f6 100%);
+  padding: 40px 24px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.dark .frlr-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 60%, #1e40af 100%);
+}
+
+.frlr-hero__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.frlr-hero__logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.frlr-hero__titles {
+  text-align: left;
+  line-height: 1.2;
+}
+
+.frlr-hero__utn {
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.frlr-hero__faculty {
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.frlr-hero__subtitle {
+  font-size: clamp(13px, 1.8vw, 16px);
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 400;
+  text-align: center;
+}
+
+.frlr-hero__alumno {
+  font-size: clamp(14px, 2vw, 17px);
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 6px 20px;
+}
+
+/* ── Contenido principal ── */
+.frlr-main {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 20px 60px;
+  box-sizing: border-box;
+}
+
+/* ── Grid de cards del menú ── */
+.frlr-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+/* ── Card individual ── */
+.frlr-menu-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.frlr-menu-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+  transform: translateY(-2px);
+}
+
+.frlr-menu-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background-color: rgba(37, 99, 235, 0.08);
+  border-radius: 10px;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  transition: background-color 0.2s ease;
+}
+
+.dark .frlr-menu-card__icon {
+  background-color: rgba(59, 130, 246, 0.12);
+}
+
+.frlr-menu-card:hover .frlr-menu-card__icon {
+  background-color: rgba(37, 99, 235, 0.15);
+}
+
+.frlr-menu-card__text {
+  flex: 1;
+  line-height: 1.3;
+}
+
+.frlr-menu-card__arrow {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+}
+
+.frlr-menu-card:hover .frlr-menu-card__arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Card de Salir — color diferente */
+.frlr-menu-card--salir {
+  border-color: #fecaca;
+}
+
+.dark .frlr-menu-card--salir {
+  border-color: #7f1d1d;
+}
+
+.frlr-menu-card--salir .frlr-menu-card__icon {
+  background-color: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+}
+
+.frlr-menu-card--salir .frlr-menu-card__arrow {
+  color: #ef4444;
+}
+
+.frlr-menu-card--salir:hover {
+  border-color: #ef4444;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.12);
+}
+
+/* ── Botones flotantes (reutilizados de common.css) ── */
+#theme-btn,
+#cafecito-btn,
+#github-btn {
+  position: fixed !important;
+  right: 24px !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background-color: var(--bg-secondary) !important;
+  border: 1px solid var(--border-color) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  color: var(--text-secondary) !important;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.07) !important;
+  transition: all 0.2s ease !important;
+  z-index: 9999 !important;
+  text-decoration: none !important;
+}
+
+#theme-btn:hover,
+#cafecito-btn:hover,
+#github-btn:hover {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #ffffff !important;
+  transform: scale(1.08) !important;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .frlr-menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .frlr-hero__header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .frlr-hero__titles {
+    text-align: center;
+  }
+}

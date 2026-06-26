@@ -33,6 +33,7 @@ Disponible para carga local en Microsoft Edge usando `manifest.edge.json`.
 * **FRGP** (General Pacheco) - `sysacadweb.frgp.utn.edu.ar` *(adaptación por Facundo Falcone)*
 * **FRRo** (Rosario) - `alumnos.frro.utn.edu.ar` *(adaptación por Martín Ratti y Agustín Santinelli)*
 * **FRVT** (Venado Tuerto) — `sysacad.frvt.utn.edu.ar`
+* **FRLR** (La Rioja) — `sysacad.frlr.utn.edu.ar`
 
 Cada regional puede usar los archivos comunes (`/common`) y/o propios (`/miRegional`), y el manifest los inyecta sólo en el dominio correspondiente.
 

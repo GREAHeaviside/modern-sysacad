@@ -55,6 +55,19 @@
         "common/common.js",
         "frro/frro.js"
       ]
+    },
+    {
+      "matches": [
+        "*://sysacad.frlr.utn.edu.ar/*"
+      ],
+      "css": [
+        "common/common.css",
+        "frlr/frlr.css"
+      ],
+      "js": [
+        "common/common.js",
+        "frlr/frlr.js"
+      ]
     }
   ],
   "web_accessible_resources": [
@@ -68,7 +81,8 @@
         "https://sysacadweb.frgp.utn.edu.ar/*",
         "https://sysacadweb.frre.utn.edu.ar/*",
         "https://sysacad.frvt.utn.edu.ar/*",
-        "https://alumnos.frro.utn.edu.ar/*"
+        "https://alumnos.frro.utn.edu.ar/*",
+        "*://sysacad.frlr.utn.edu.ar/*"
       ]
     }
   ]
